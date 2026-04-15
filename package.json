@@ -1,0 +1,22 @@
+{
+  "name": "envhub",
+  "version": "1.0.0",
+  "description": "Universal secret manager. One encrypted vault, every project.",
+  "bin": { "envhub": "./bin/envhub.js" },
+  "main": "lib/vault.js",
+  "scripts": {
+    "test": "node test/run.js",
+    "test:vault": "node test/vault.test.js",
+    "test:crypto": "node test/crypto.test.js",
+    "test:parser": "node test/parser.test.js",
+    "test:scanner": "node test/scanner.test.js",
+    "test:injector": "node test/injector.test.js",
+    "test:cli": "node test/cli.test.js"
+  },
+  "keywords": ["env", "secrets", "vault", "dotenv", "encryption", "environment-variables", "secret-management"],
+  "author": "Corey Redwine <corey@forgedev.studio>",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/credwine/envhub" },
+  "homepage": "https://github.com/credwine/envhub#readme",
+  "engines": { "node": ">=18.0.0" }
+}
